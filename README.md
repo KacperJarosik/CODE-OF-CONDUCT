@@ -1,6 +1,6 @@
 # Regulamin zachowania na wydarzeniach
 
-[English version](#code-of-conduct-for-events-organized-by-the-student-council)
+[English version](#code-of-conduct-for-events)
 
 ## 1. Cel i zakres
 
