@@ -1,4 +1,4 @@
-# Regulamin zachowania na wydarzeniach organizowanych przez samorząd studencki
+# Regulamin zachowania na wydarzeniach
 
 [English version](#code-of-conduct-for-events-organized-by-the-student-council)
 
@@ -75,7 +75,7 @@ Organizator udostępnia regulamin przed wydarzeniem oraz dba o to, aby był łat
 
 ---
 
-# Code of Conduct for Events Organized by the Student Council
+# Code of Conduct for Events
 
 ## 1. Purpose and scope
 
